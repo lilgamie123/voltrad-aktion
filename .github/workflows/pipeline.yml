@@ -57,5 +57,5 @@ jobs:
           path: .
 
       - name: Auf GitHub Pages veröffentlichen
-        id: seite
+        id: deployment
         uses: actions/deploy-pages@v5
